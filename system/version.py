@@ -148,7 +148,7 @@ class BuildMetadata:
 
   @property
   def channel_type(self) -> str:
-    if self.channel.endswith("-tici"):
+    if self.channel.endswith("-tici") or self.channel.startswith("tici-"):
       return "tici"
     elif self.development_channel:
       return "development"
